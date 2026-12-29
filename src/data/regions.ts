@@ -314,6 +314,40 @@ const RAW_REGIONS: Region[] = [
     ],
   },
   {
+    slug: "skyland-cilingir",
+    name: "Skyland Çilingir",
+    title: "Skyland Çilingir 7/24 | Hasarsız | 0536 940 56 56",
+    description:
+      "Skyland çilingir: 15 dakikada kapınızda, hasarsız garantili. Gelmeden net fiyat, sürpriz yok. 14 yıllık deneyim. Skyland çilingir 0536 940 56 56",
+    h1: "Skyland Çilingir — Skyland İstanbul Kuleleri ve Çevresine 7/24",
+    intro:
+      "Skyland'de çilingir mi arıyorsunuz? Skyland İstanbul rezidans ve ofis kuleleri, Seyrantepe ve Maslak hattı çevresine ortalama 10-15 dakikada ulaşıyoruz. Yüksek katlı rezidanslarda blok, kat ve daire teyidini hızlı yaparak yanlış giriş kaynaklı gecikmeleri azaltıyoruz. Gelmeden önce net fiyat bildiriyoruz, kapıda sürpriz yok. İstanbul Anahtarcılar ve Çilingirciler Odası kayıtlı yetkili firmamız 14 yıllık deneyimiyle hasarsız ve garantili hizmet sunar.",
+    responseTime: "10-15 dakika",
+    district: "Sarıyer",
+    priority: 2,
+    faqs: [
+      {
+        question: "Skyland çevresinde hangi bölgelere hizmet veriyorsunuz?",
+        answer:
+          "Skyland İstanbul ve çevresindeki Seyrantepe, Maslak ve Ayazağa hattı dahil yakın bölgelere hizmet veriyoruz. Ortalama 10-15 dakikada kapınızdayız.",
+      },
+      {
+        question: "Skyland'de gece çilingir var mı?",
+        answer: "Evet, 7/24 aktif ekibimiz gece de Skyland ve çevresine hizmet veriyor.",
+      },
+      {
+        question: "Rezidans kartlı veya elektronik kilit sistemine müdahale eder misiniz?",
+        answer:
+          "Mekanik kilit ve silindir tarafında destek veririz; elektronik kart ve yazılım arızasında üretici veya site teknik servisine yönlendirme gerekebilir.",
+      },
+      {
+        question: "Fiyatı önceden öğrenebilir miyim?",
+        answer:
+          "Kesinlikle. Gelmeden önce iş kalemini ve yaklaşık ücret aralığını telefonda netleştiriyoruz.",
+      },
+    ],
+  },
+  {
     slug: "nisantasi-cilingir",
     name: "Nişantaşı Çilingir",
     title: "Nişantaşı Çilingir | Lüks Konut ve Mağaza Kilit Servisi",

@@ -13,6 +13,14 @@ const StickyCallBar = dynamic(
   { ssr: false, loading: () => null }
 );
 
+const ConsentBannerOffset = dynamic(
+  () =>
+    import("@/components/layout/ConsentBannerOffset").then(
+      (m) => m.ConsentBannerOffset
+    ),
+  { ssr: false, loading: () => null }
+);
+
 const inter = Inter({
   subsets: ["latin", "latin-ext"],
   weight: ["400", "600", "700"],
@@ -66,6 +74,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         {children}
         <Footer />
         <StickyCallBar />
+        <ConsentBannerOffset />
         <Script id="dubixguard-config" strategy="afterInteractive">
           {`window.DubixGuardConfig = {
   token: "dg_live_49103557698026361283bbfd3981864f5ac68b1c8750a692",
