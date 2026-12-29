@@ -32,9 +32,10 @@ export function StickyCallBar() {
 
   return (
     <div
+      style={{ bottom: "var(--dg-consent-offset, 0px)" }}
       className={`fixed bottom-0 left-0 right-0 z-50 w-full min-w-0 overflow-x-hidden md:hidden ${
         visible ? "pointer-events-auto" : "pointer-events-none"
-      } transition-transform duration-300 ease-out ${
+      } transition-[transform,bottom] duration-300 ease-out ${
         visible ? "translate-y-0" : "translate-y-full"
       }`}
       aria-hidden={!visible}
